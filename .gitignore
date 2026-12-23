@@ -4,3 +4,14 @@ src-tauri/target/
 src-tauri/gen/
 .DS_Store
 *.log
+android/build/
+android/**/__pycache__/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+*.pem
+*.properties.local

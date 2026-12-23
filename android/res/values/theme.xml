@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LiteAsk" parent="@android:style/Theme.Material.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@drawable/panel</item>
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="android:colorAccent">#3855CB</item>
+        <item name="android:backgroundDimAmount">0.28</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
